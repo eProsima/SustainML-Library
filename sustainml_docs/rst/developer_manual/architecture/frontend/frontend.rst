@@ -88,6 +88,8 @@ How the Front-End uses the Back-End
   files use the ``/saved_files``, ``/save_*``, ``/load_*``, ``/delete_saved_file`` and ``/wipe_db`` endpoints.
   Loaded tasks are shown by asking ``/results`` for them, exactly as for a live task.
 
+.. _backend_rest_api:
+
 REST API of the Back-End
 ------------------------
 

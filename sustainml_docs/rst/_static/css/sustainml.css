@@ -14,3 +14,37 @@ img.sustainml-title-logo {
     max-width: 36rem;
     margin: 1rem auto 2rem;
 }
+
+/* Title page cards, with the green of the SustainML logo */
+.sustainml-cards {
+    --sustainml-green: #64c537;
+}
+
+.sustainml-cards .sd-card {
+    background: var(--color-background-secondary);
+    border: 1px solid var(--color-background-border);
+    border-radius: 0.5rem;
+    box-shadow: none;
+    transition: border-color 0.15s, transform 0.15s;
+}
+
+.sustainml-cards .sd-card:hover {
+    border-color: var(--sustainml-green);
+    transform: translateY(-2px);
+}
+
+.sustainml-cards .sd-card-title {
+    font-weight: 600;
+    color: var(--color-foreground-primary);
+}
+
+.sustainml-cards .sd-card-title svg {
+    color: var(--sustainml-green);
+    margin-right: 0.35rem;
+    vertical-align: -0.2em;
+}
+
+.sustainml-cards .sd-card-text {
+    color: var(--color-foreground-secondary);
+    text-align: left !important;  /* the theme justifies every paragraph with !important */
+}

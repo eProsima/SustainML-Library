@@ -106,7 +106,7 @@ The ``docker-compose.yaml`` file deploys the following containers:
 * ``app_requirements``, ``ml_model_metadata``, ``ml_model``, ``hw_constraints``, ``hw_resources`` and ``carbon_tracker``: the module nodes.
   The ``ml_model_metadata`` container also starts the Neo4j database used by the ML Model Metadata and ML Model Provider nodes.
   The ``carbon_tracker`` container mounts ``/sys`` read-only to measure the energy consumption.
-* ``front_end``: the web front end of work package 4, which the GUI does not use.
+* ``front_end``: the web front end of WP4 (Inria), which talks to the same REST API of the backend as the GUI.
 
 To run your own version of a node instead, comment out its entry in ``docker-compose.yaml``.
 

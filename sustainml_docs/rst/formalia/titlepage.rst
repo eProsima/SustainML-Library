@@ -40,6 +40,46 @@ The framework follows a human-centric, interactive and transparent design: it sh
 model, hardware figures and carbon footprint) to the user, who makes the decisions.
 The common optimization approaches of AutoML, by contrast, are black-box and fully automated.
 
+.. grid:: 1 1 2 2
+   :gutter: 3
+   :class-container: sustainml-cards
+
+   .. grid-item-card:: :octicon:`container;1.2em` Run it with Docker
+      :link: installation_docker
+      :link-type: ref
+
+      Deploy the whole framework, desktop application included, with Docker Compose.
+
+   .. grid-item-card:: :octicon:`tools;1.2em` Install from sources
+      :link: installation_framework
+      :link-type: ref
+
+      Build the library, the module nodes and the desktop application with colcon.
+
+   .. grid-item-card:: :octicon:`book;1.2em` User manual
+      :link: user_manual_overview
+      :link-type: ref
+
+      Define a problem, read and compare the results, and save your work, screen by screen.
+
+   .. grid-item-card:: :octicon:`stack;1.2em` Architecture
+      :link: architecture
+      :link-type: ref
+
+      The Front-End, the Back-End and the six module nodes, and the data they exchange.
+
+   .. grid-item-card:: :octicon:`plug;1.2em` Maintaining and extending
+      :link: extending_framework
+      :link-type: ref
+
+      Adapt the framework to other hardware, other models or new tasks.
+
+   .. grid-item-card:: :octicon:`tag;1.2em` Release notes
+      :link: release_notes
+      :link-type: ref
+
+      What each version of the framework brings.
+
 .. raw:: html
 
    <hr>

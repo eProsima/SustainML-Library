@@ -13,9 +13,10 @@
 <!-- front-end -->
 <g id="front-end" class="module_node" style="cursor:pointer">
 <rect x="160" y="108" width="800" height="92" rx="12" fill="#fde8e6" stroke="#c0504d" stroke-width="2"/>
-<text x="560" y="140" text-anchor="middle" class="sml-arch-t sml-arch-b">Front-End: sustainml desktop application</text>
-<text x="560" y="165" text-anchor="middle" class="sml-arch-s">C++ and QML (Qt 5.15): problem definition, results, YOLO / U-Net / Hugging Face model screens,</text>
-<text x="560" y="185" text-anchor="middle" class="sml-arch-s">node status, save and load</text>
+<text x="560" y="134" text-anchor="middle" class="sml-arch-t sml-arch-b">Front-End: sustainml desktop application</text>
+<text x="560" y="155" text-anchor="middle" class="sml-arch-s">WP4 (Inria), WP5 (eProsima)</text>
+<text x="560" y="175" text-anchor="middle" class="sml-arch-s">C++ and QML (Qt 5.15): problem definition, results, YOLO / U-Net / Hugging Face model screens,</text>
+<text x="560" y="192" text-anchor="middle" class="sml-arch-s">node status, save and load</text>
 </g>
 <line x1="560" y1="200" x2="560" y2="262" stroke="#333" stroke-width="2" marker-end="url(#sml_arch_arrow)" marker-start="url(#sml_arch_arrow2)"/>
 <text x="575" y="236" class="sml-arch-lab">REST API, JSON over HTTP (127.0.0.1:5001)</text>
