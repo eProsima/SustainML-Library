@@ -243,7 +243,7 @@ Node Template
 The following is the Python API provided for the :ref:`hwprovider_node`.
 The functionality of the node is implemented within ``task_callback()``, which receives the :ref:`mlmodel_type`, the :ref:`apprequirements_type` and the :ref:`hardware_constraints_type`, and fills the :ref:`hardware_resource_type` output.
 The response to the configuration requests forwarded by the orchestrator is implemented within ``configuration_callback()``.
-A new hardware evaluation can be added as another branch of ``task_callback()``, and its hardware name added to the reply to the ``hardwares`` request.
+A new hardware evaluation can be added as another branch of ``task_callback()``, and its hardware name added to the reply to the ``hardwares`` request (see :ref:`new_hardware`).
 
 The template below is a shortened version of ``sustainml-wp2/hw_resources_provider_node.py`` (`full file on GitHub <https://github.com/eProsima/sustainml-wp2/blob/main/hw_resources_provider_node.py>`__).
 It keeps the structure of the node and the way it reads and writes its data, with a single ``evaluate()`` function to implement. It leaves out, as described above:

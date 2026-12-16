@@ -62,7 +62,8 @@ The software is split into the following packages of the ``sustainml_lib`` repos
   callback that answers configuration requests; the library hides the DDS communication.
 * ``sustainml_modules``: the nodes themselves, grouped by the work package of the project that developed them
   (``sustainml-wp1`` to ``sustainml-wp5``).
-  The ``sustainml-wp4`` folder holds a web front end that the current framework does not use.
+  The ``sustainml-wp4`` folder holds the web front end of WP4 (Inria), a Flask application that talks to the same
+  REST API of the Back-End; the ``sustainml-framework`` launcher starts the desktop Front-End.
 
 Some nodes also rely on external services that run on the same machine: a `Neo4j <https://neo4j.com/>`_ database with
 the knowledge graph of ML goals and models (``bolt://localhost:7687``), an `Ollama <https://ollama.com/>`_ server with

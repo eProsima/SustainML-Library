@@ -50,6 +50,7 @@
    /rst/developer_manual/architecture/architecture
    /rst/developer_manual/configuration_request/configuration_request
    /rst/developer_manual/data_model/data_model
+   /rst/developer_manual/extending/extending
 
 .. _index_release_notes:
 
