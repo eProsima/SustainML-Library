@@ -21,3 +21,8 @@ WP4 components are integrated into the SustainML Framework through the `sustainm
 End users should follow the installation and deployment instructions in the SustainML Framework repository:
 
 https://github.com/eProsima/SustainML-Framework
+
+---
+
+<a href="https://sustainml.eu"><img src="../../../.figures/eu_funded.png" align="left" hspace="8" vspace="2" height="60" ></a>
+This project has received funding from the European Union’s Horizon Europe research and innovation programme (HORIZON-CL4-2021-HUMAN-01) under grant agreement No 101070408.
