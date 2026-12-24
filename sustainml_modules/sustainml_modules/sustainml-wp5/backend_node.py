@@ -639,7 +639,10 @@ def signal_handler(sig, frame):
 # Main program execution
 if __name__ == '__main__':
     signal.signal(signal.SIGINT, signal_handler)
-    hf_token = os.getenv("HF_TOKEN")
+    # None, not "", when HF_TOKEN is empty (as docker-compose sets it when the host has none):
+    # huggingface_hub 1.0+ sends an empty token as an "Authorization: Bearer " header, which
+    # fails the model downloads of the nodes
+    hf_token = os.getenv("HF_TOKEN") or None
     if not hf_token:
         print("Error: The HF_TOKEN environment variable is missing or empty. Please set it before starting the node.")
     print("Back-end Node running, use Ctrl+C to terminate. Server listening at http://" + server_ip_address + ":" + str(server_port) + "/")
