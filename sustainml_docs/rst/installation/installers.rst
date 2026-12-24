@@ -15,17 +15,16 @@ It has the following sections:
 The installers are attached to the `releases of the SustainML Framework repository
 <https://github.com/eProsima/SustainML-Framework/releases>`_:
 
-* ``sustainml_<version>_ubuntu24.04_amd64.deb``: package for Ubuntu 24.04 (64-bit, amd64).
-* ``SustainML-<version>-Windows-x64-Setup.exe``: installer for 64-bit Windows 11, or Windows 10 version 21H2 (build
+* ``sustainml_1.0.0_ubuntu24.04_amd64.deb``: package for Ubuntu 24.04 (64-bit, amd64).
+* ``SustainML-1.0.0-Windows-x64-Setup.exe``: installer for 64-bit Windows 11, or Windows 10 version 21H2 (build
   19044) or later.
 
 Both install the whole framework, already compiled: the module nodes, the back end, the Neo4j database of the ML Model
 Provider and the desktop application.
 They start everything with a single ``sustainml`` command or shortcut.
+To build the framework from sources instead, see :ref:`installation_framework`.
 
-The ``llama3`` language model runs on the same computer, and the steps that use it (defining a problem, the Hugging Face
-search and the comparison of models) need about 8 GB of memory.
-SustainML shows a warning when it starts with less memory.
+SustainML needs about 8 GB of memory for the ``llama3`` language model, and shows a warning when it starts with less.
 
 .. _installation_installers_ubuntu:
 
@@ -36,7 +35,7 @@ Install the package with apt, which also installs the system libraries it needs 
 
 .. code-block:: bash
 
-    sudo apt install ./sustainml_<version>_ubuntu24.04_amd64.deb
+    sudo apt install ./sustainml_1.0.0_ubuntu24.04_amd64.deb
 
 Everything is installed in ``/opt/sustainml``.
 Start SustainML from the applications menu, or from a terminal:
@@ -62,8 +61,9 @@ Windows
 On Windows, SustainML runs in its own Linux system, the ``SustainML-WSL`` distribution of the Windows Subsystem for
 Linux (WSL 2): Ubuntu 24.04 with the SustainML package installed.
 Its desktop application opens as a normal Windows window.
+WSL is part of Windows and setup prepares it, so no separate Ubuntu installation or dual boot is needed.
 
-#.  Run ``SustainML-<version>-Windows-x64-Setup.exe``.
+#.  Run ``SustainML-1.0.0-Windows-x64-Setup.exe``.
     If WSL is missing or too old, setup installs it (Windows asks for administrator permission), then asks to restart
     Windows and to run setup again.
 #.  Choose the installation folder, by default ``%LOCALAPPDATA%\SustainML``.
@@ -80,19 +80,6 @@ In the file dialogs of the application, the ``Windows`` folder leads to the Wind
 a dataset.
 The saved results are in ``\\wsl$\SustainML-WSL\home\sustainml\.local\share\sustainml``, which can be opened from the
 Windows Explorer.
-
-WSL can use half of the memory of the computer by default, so the 8 GB that ``llama3`` needs mean a computer with
-16 GB.
-The memory of WSL is set in the file ``.wslconfig`` of the Windows user folder (``%UserProfile%\.wslconfig``), for
-example:
-
-.. code-block:: ini
-
-    [wsl2]
-    memory=8GB
-
-When that memory is full, WSL swaps to a file on drive ``C:``, even if SustainML is installed on another drive, so keep
-a few GB free on ``C:``.
 
 To uninstall SustainML, use *Uninstall SustainML* in the Start menu, or Windows' installed apps.
 This removes the ``SustainML-WSL`` distribution with everything in it, the shortcuts and the installation folder; WSL
@@ -117,9 +104,6 @@ terminal*).
 
 Without an NVIDIA GPU, ``llama3`` runs on the processor: defining a problem takes a few minutes, and a Hugging Face
 search or a comparison of models can take more than ten.
-
-To estimate the hardware figures of a Hugging Face model, SustainML downloads the model and loads it whole in 16-bit
-precision, which needs about 2 GB of memory per billion parameters.
 
 .. _installation_installers_settings:
 

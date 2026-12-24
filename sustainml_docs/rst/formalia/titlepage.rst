@@ -48,19 +48,13 @@ The common optimization approaches of AutoML, by contrast, are black-box and ful
       :link: installation_installers
       :link-type: ref
 
-      Install the whole framework on Ubuntu 24.04 or Windows with its installer, without building anything.
+      Install the whole framework on Ubuntu 24.04 or Windows with its installer, or build it from sources.
 
    .. grid-item-card:: :octicon:`container;1.2em` Run it with Docker
       :link: installation_docker
       :link-type: ref
 
       Deploy the whole framework, desktop application included, with Docker Compose.
-
-   .. grid-item-card:: :octicon:`tools;1.2em` Install from sources
-      :link: installation_framework
-      :link-type: ref
-
-      Build the library, the module nodes and the desktop application with colcon.
 
    .. grid-item-card:: :octicon:`book;1.2em` User manual
       :link: user_manual_overview
