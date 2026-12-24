@@ -44,6 +44,12 @@ The common optimization approaches of AutoML, by contrast, are black-box and ful
    :gutter: 3
    :class-container: sustainml-cards
 
+   .. grid-item-card:: :octicon:`download;1.2em` Install it
+      :link: installation_installers
+      :link-type: ref
+
+      Install the whole framework on Ubuntu 24.04 or Windows with its installer, without building anything.
+
    .. grid-item-card:: :octicon:`container;1.2em` Run it with Docker
       :link: installation_docker
       :link-type: ref

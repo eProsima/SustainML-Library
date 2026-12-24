@@ -12,6 +12,8 @@ Version 1.0.0
 
 This release includes the following **features**:
 
+* **Installers** for Ubuntu 24.04 (a ``.deb`` package) and for 64-bit Windows (a setup program that installs the
+  framework in WSL 2), which install the whole framework already compiled.
 * Support for the **Axelera Edge 130p** board: the YOLO models of the board, with the latency and power measured on
   it and the memory computed from the model. The model is chosen for the goal and for what the problem description asks for (accuracy, speed or
   energy), or selected by hand.
@@ -63,6 +65,7 @@ This release includes the following **documentation** updates:
 
 * New user manual of the application, with screenshots of every screen.
 * Developer manual updated: architecture, module nodes, configuration requests and data model.
+* New installation page for the installers.
 * Installation with Docker updated.
 
 This release includes the following **dependencies update**:

@@ -21,6 +21,7 @@
    :numbered: 2
    :hidden:
 
+   /rst/installation/installers
    /rst/installation/docker
    /rst/installation/framework
    /rst/installation/library
