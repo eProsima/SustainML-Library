@@ -17,7 +17,7 @@ The nodes communicate through the `DDS (Data Distribution Service) protocol <htt
 During the installation process, some of the `Fast DDS requirements <https://fast-dds.docs.eprosima.com/en/latest/installation/sources/sources_linux.html#requirements>`_ will need to be addressed.
 
 The following sections describe the steps to install the *SustainML Library* on **Ubuntu** (the continuous integration of the library builds it on Ubuntu 24.04).
-The Python dependencies (for example, ``torch==2.4.1``) require Python 3.10, 3.11 or 3.12.
+The Python dependencies (for example, ``torch==2.13.0`` and ``transformers==5.27.1``) require Python 3.11 or 3.12.
 
 .. _installation_library_dependencies:
 
